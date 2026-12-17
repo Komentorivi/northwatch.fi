@@ -87,7 +87,7 @@ p{margin:0 0 14px}
 .btn.solid:hover{background:var(--snow)}
 .btn.ghost{color:var(--snow);background:rgba(69,227,255,.08);box-shadow:inset 0 0 0 1px var(--wire)}
 .btn.ghost:hover{background:rgba(69,227,255,.16)}
-.price{margin-top:18px;font:400 14px var(--data);color:var(--mute)}
+.price{margin-top:20px;font:500 16px var(--data);color:var(--snow)}
 .shot{margin:clamp(40px,6vw,72px) 0 0;position:relative}
 .shot .panel{padding:6px}
 .shot img{width:100%;height:auto;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
@@ -233,6 +233,13 @@ h2{font-size:clamp(32px,4.6vw,56px);line-height:1.02;letter-spacing:-.005em;max-
 .trust h3{font-size:22px;margin:0 0 8px;color:var(--ion)}
 .trust p{font-size:17px;margin:0}
 
+/* pilot */
+.terms{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:44px}
+.terms h3{font-size:23px}
+.terms h3+p{margin-top:16px;font-size:17px}
+.maker p{max-width:38em}
+@media (max-width:760px){.terms{grid-template-columns:minmax(0,1fr)}}
+
 /* contact */
 .contact{margin-top:clamp(72px,10vw,128px);padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--edge);
   background:radial-gradient(ellipse at 20% 0%,rgba(69,227,255,.10),transparent 55%)}
@@ -258,7 +265,7 @@ footer .sp{flex:1}
       <a href="#how">How it works</a>
       <a href="#case">A real case</a>
       <a class="lang" href="../" hreflang="fi" lang="fi" aria-label="Suomeksi">FI</a>
-      <a class="cta" href="#contact">Get early access</a>
+      <a class="cta" href="#contact">Join the pilot</a>
     </nav>
   </div>
 </header>
@@ -271,10 +278,10 @@ footer .sp{flex:1}
       <h1>Your network, watched day and night.</h1>
       <p class="lede">Northwatch keeps an eye on every device in your business and tells you <b>only when something real happens</b>, in plain words. No expertise needed. <b>It gives you the facts, you make the call.</b></p>
       <div class="ctas">
-        <a class="btn solid" href="#contact">Get early access</a>
+        <a class="btn solid" href="#pilot">Join the pilot</a>
         <a class="btn ghost" href="#how">See how it works</a>
       </div>
-      <p class="price">One affordable monthly price. No IT department needed.</p>
+      <p class="price">Looking for 3 pilot companies. Free for 3 months.</p>
     </div>
     <div class="device" aria-label="Example of a Northwatch alarm on a phone">
       <div class="phone">
@@ -425,13 +432,44 @@ footer .sp{flex:1}
 </section>
 </main>
 
+<section id="pilot">
+  <div class="wrap">
+    <p class="kicker">Pilot</p>
+    <h2>Three companies, three months, free.</h2>
+    <p class="intro">We are looking for the first companies to try Northwatch in everyday use. You see what happens in your network, and your feedback shapes the product.</p>
+    <ol class="steps">
+      <li class="panel"><h3>A 20-minute demo</h3><p>You see Northwatch working, and we check together whether it suits your network. It costs nothing and commits you to nothing.</p></li>
+      <li class="panel"><h3>Installed for you</h3><p>Mikko, who builds Northwatch, installs it with you. We agree in writing what is monitored and who sees the data.</p></li>
+      <li class="panel"><h3>Three months of use</h3><p>You tell us once a month, in 15 minutes, what was useful and what was not. You can stop whenever you like.</p></li>
+    </ol>
+    <div class="terms">
+      <div><h3>A good fit</h3>
+        <ul class="ticks">
+          <li>Your company has roughly 5 to 30 people.</li>
+          <li>Your network has its own firewall, and you or your IT support can change its settings.</li>
+          <li>There is room for a small computer that stays on.</li>
+        </ul>
+      </div>
+      <div><h3>Good to know</h3><p>Northwatch is still being developed, and you would be among its first users. It does not replace your firewall or antivirus: they stay as they are, and Northwatch works alongside them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="maker">
+  <div class="wrap maker">
+    <p class="kicker">Who makes it</p>
+    <h2>Hi, I'm Mikko.</h2>
+    <p>I wanted to know what really happens in my own network, without reading logs every evening. So I built Northwatch. When you write, you talk directly to the person who makes it.</p>
+  </div>
+</section>
+
 <section id="contact" class="contact">
   <div class="wrap">
-    <p class="kicker">Early access</p>
-    <h2>Want it watching your network?</h2>
-    <p class="intro">Northwatch is in early access for Finnish businesses, and for home networks too. Send us a message and we'll tell you more and show it working on your own network.</p>
+    <p class="kicker">Get in touch</p>
+    <h2>Want to be one of the three?</h2>
+    <p class="intro">Write a couple of lines about your company. We'll reply and find a time for the demo.</p>
     <div class="ctas">
-      <a class="btn solid" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;?subject=Northwatch%20early%20access">Email &#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;</a>
+      <a class="btn solid" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;?subject=Northwatch%20pilot&amp;body=Company%3A%0ANumber%20of%20employees%3A%0AWhat%20made%20you%20interested%3A%0A">Email &#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;</a>
     </div>
   </div>
 </section>

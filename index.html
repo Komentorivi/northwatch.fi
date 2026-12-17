@@ -87,7 +87,7 @@ p{margin:0 0 14px}
 .btn.solid:hover{background:var(--snow)}
 .btn.ghost{color:var(--snow);background:rgba(69,227,255,.08);box-shadow:inset 0 0 0 1px var(--wire)}
 .btn.ghost:hover{background:rgba(69,227,255,.16)}
-.price{margin-top:18px;font:400 14px var(--data);color:var(--mute)}
+.price{margin-top:20px;font:500 16px var(--data);color:var(--snow)}
 .shot{margin:clamp(40px,6vw,72px) 0 0;position:relative}
 .shot .panel{padding:6px}
 .shot img{width:100%;height:auto;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
@@ -233,6 +233,13 @@ h2{font-size:clamp(32px,4.6vw,56px);line-height:1.02;letter-spacing:-.005em;max-
 .trust h3{font-size:22px;margin:0 0 8px;color:var(--ion)}
 .trust p{font-size:17px;margin:0}
 
+/* pilot */
+.terms{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:44px}
+.terms h3{font-size:23px}
+.terms h3+p{margin-top:16px;font-size:17px}
+.maker p{max-width:38em}
+@media (max-width:760px){.terms{grid-template-columns:minmax(0,1fr)}}
+
 /* contact */
 .contact{margin-top:clamp(72px,10vw,128px);padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--edge);
   background:radial-gradient(ellipse at 20% 0%,rgba(69,227,255,.10),transparent 55%)}
@@ -258,7 +265,7 @@ footer .sp{flex:1}
       <a href="#how">Miten se toimii</a>
       <a href="#case">Tositapaus</a>
       <a class="lang" href="en/" hreflang="en" lang="en" aria-label="In English">EN</a>
-      <a class="cta" href="#contact">Pyydä esittely</a>
+      <a class="cta" href="#contact">Hae pilottiin</a>
     </nav>
   </div>
 </header>
@@ -271,10 +278,10 @@ footer .sp{flex:1}
       <h1>Verkkosi vahdissa yötä päivää.</h1>
       <p class="lede">Northwatch pitää silmällä jokaista yrityksesi laitetta ja kertoo sinulle <b>vain silloin, kun jotain oikeasti tapahtuu</b>, selkeällä suomella. Tietoturva-asiantuntijaksi ei tarvitse ryhtyä. <b>Northwatch kertoo tosiasiat, sinä päätät.</b></p>
       <div class="ctas">
-        <a class="btn solid" href="#contact">Pyydä esittely</a>
+        <a class="btn solid" href="#pilot">Hae pilottiin</a>
         <a class="btn ghost" href="#how">Katso, miten se toimii</a>
       </div>
-      <p class="price">Edullinen kuukausihinta. Omaa IT-osastoa ei tarvita.</p>
+      <p class="price">Etsimme 3 pilottiyritystä. 3 kuukautta ilmaiseksi.</p>
     </div>
     <div class="device" aria-label="Esimerkki Northwatchin hälytyksestä puhelimessa">
       <div class="phone">
@@ -425,13 +432,44 @@ footer .sp{flex:1}
 </section>
 </main>
 
+<section id="pilot">
+  <div class="wrap">
+    <p class="kicker">Pilotti</p>
+    <h2>Kolme yritystä, kolme kuukautta, ilmaiseksi.</h2>
+    <p class="intro">Etsimme ensimmäisiä yrityksiä kokeilemaan Northwatchia arjessa. Sinä näet, mitä verkossasi tapahtuu, ja palautteesi vaikuttaa siihen, millainen tuotteesta tulee.</p>
+    <ol class="steps">
+      <li class="panel"><h3>Esittely, 20 minuuttia</h3><p>Näet Northwatchin toiminnassa, ja katsomme yhdessä, sopiiko se verkkoosi. Esittely ei maksa eikä sido mihinkään.</p></li>
+      <li class="panel"><h3>Asennus puolestasi</h3><p>Northwatchin tekijä Mikko asentaa sen kanssasi. Sovimme kirjallisesti, mitä valvotaan ja kuka näkee tiedot.</p></li>
+      <li class="panel"><h3>Kolme kuukautta käyttöä</h3><p>Kerrot kerran kuussa 15 minuutissa, mistä oli hyötyä ja mistä ei. Voit lopettaa milloin haluat.</p></li>
+    </ol>
+    <div class="terms">
+      <div><h3>Sopii sinulle, jos</h3>
+        <ul class="ticks">
+          <li>Yrityksessäsi on noin 5–30 työntekijää.</li>
+          <li>Verkossanne on oma palomuuri, jonka asetuksia sinä tai IT-tukenne voi muuttaa.</li>
+          <li>Tiloistanne löytyy paikka pienelle tietokoneelle, joka on aina päällä.</li>
+        </ul>
+      </div>
+      <div><h3>Hyvä tietää</h3><p>Northwatchia kehitetään vielä, ja olisit sen ensimmäisiä käyttäjiä. Se ei korvaa palomuuria tai virustorjuntaa: ne jäävät ennalleen, ja Northwatch toimii niiden rinnalla.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="maker">
+  <div class="wrap maker">
+    <p class="kicker">Kuka tämän tekee</p>
+    <h2>Hei, olen Mikko.</h2>
+    <p>Halusin tietää, mitä omassa verkossani oikeasti tapahtuu, ilman että luen lokeja joka ilta. Siksi rakensin Northwatchin. Kun kirjoitat, puhut suoraan sen tekijän kanssa.</p>
+  </div>
+</section>
+
 <section id="contact" class="contact">
   <div class="wrap">
-    <p class="kicker">Ennakkokäyttö</p>
-    <h2>Haluatko Northwatchin vahtimaan verkkoasi?</h2>
-    <p class="intro">Northwatch on ennakkokäytössä suomalaisille yrityksille ja myös kotiverkkoihin. Lähetä viesti, niin kerromme lisää ja näytämme Northwatchin toiminnassa omassa verkossasi.</p>
+    <p class="kicker">Ota yhteyttä</p>
+    <h2>Haluatko yhdeksi kolmesta?</h2>
+    <p class="intro">Kerro parilla rivillä yrityksestäsi. Vastaamme ja sovimme ajan esittelylle.</p>
     <div class="ctas">
-      <a class="btn solid" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;?subject=Northwatch%20esittely">Kirjoita: &#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;</a>
+      <a class="btn solid" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;?subject=Northwatch-pilotti&amp;body=Yritys%3A%0ATy%C3%B6ntekij%C3%B6it%C3%A4%3A%0AMik%C3%A4%20kiinnosti%3A%0A">Kirjoita: &#104;&#101;&#108;&#108;&#111;&#64;&#114;&#111;&#111;&#116;&#115;&#101;&#99;&#46;&#102;&#105;</a>
     </div>
   </div>
 </section>
